@@ -1,0 +1,28 @@
+{
+  "name": "crypto-assignment-4-ws",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samueljsong/Crypto-Assignment-4-Ws.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/samueljsong/Crypto-Assignment-4-Ws/issues"
+  },
+  "homepage": "https://github.com/samueljsong/Crypto-Assignment-4-Ws#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "express4": "^0.0.1",
+    "socket.io": "^4.8.3"
+  }
+}
