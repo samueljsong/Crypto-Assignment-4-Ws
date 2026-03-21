@@ -21,6 +21,15 @@ io.on('connection', (socket) => {
   socket.on('sendRsaPublicKey', (data) => {
     socket.broadcast.emit("receiveRsaPublicKey", data);
   })
+
+  socket.on('sendEncryptedAesKey', (data) => {
+    socket.broadcast.emit("receiveEncryptedAesKey", data);
+  })
+
+  socket.on('sendEncryptedImage', (data) => {
+    socket.broadcast.emit("receiveEncryptedImage", data);
+  });
+
 });
 
 function broadcastMessage(data) {
